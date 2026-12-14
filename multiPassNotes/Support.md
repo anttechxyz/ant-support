@@ -40,7 +40,7 @@ Multi-Pass Notebook is a privacy-focused note app where:
 ## 📬 Contact Us
 
 - **Email:** anttech@foxmail.com  
-- **GitHub:** https://zxtechxz.github.io/ant-support/multiPassNotes/Support.html
+- **GitHub:** https://anttechxyz.github.io/ant-support/multiPassNotes/Support.html
 
 ---
 
