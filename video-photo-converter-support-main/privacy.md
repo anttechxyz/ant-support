@@ -54,5 +54,5 @@ We may update this Privacy Policy from time to time. When we do, we will update 
 
 If you have any questions or concerns about this policy, please visit our support page:
 
-[https://zxtechxz.github.io/ant-support/video-photo-converter-support-main/](https://zxtechxz.github.io/ant-support/video-photo-converter-support-main/)  
+[https://anttechxyz.github.io/ant-support/video-photo-converter-support-main/](https://anttechxyz.github.io/ant-support/video-photo-converter-support-main/)  
 Or email us at anttech@foxmail.com.  
